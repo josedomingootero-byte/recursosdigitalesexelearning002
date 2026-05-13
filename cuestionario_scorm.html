@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="es">
+<head>
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<link rel="stylesheet" type="text/css" href="nav.css" />
+<meta http-equiv="content-type" content="text/html;  charset=utf-8" />
+<title>Cuestionario Scorm | recursos digitale exelearnin </title>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<meta name="author" content="Jose Domingo Otero Lopez" />
+<link rel="license" type="text/html" href="http://creativecommons.org/licenses/by-sa/4.0/" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<!--[if lt IE 9]><script type="text/javascript" src="exe_html5.js"></script><![endif]-->
+<script type="text/javascript" src="exe_jquery.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body class="exe-web-site" id="exe-node-2"><script type="text/javascript">document.body.className+=" js"</script>
+<div id="content">
+<p id="skipNav"><a href="#main" class="sr-av">Saltar la navegación</a></p>
+<header id="header" ><div id="headerContent">recursos digitale exelearnin</div></header>
+<nav id="siteNav">
+<ul>
+   <li><a href="index.html" class="daddy main-node">Actividad de Geogebra</a></li>
+   <li><a href="actividad_desplegable.html" class="no-ch">Actividad Desplegable</a></li>
+   <li id="active"><a href="cuestionario_scorm.html" class="active no-ch">Cuestionario Scorm</a></li>
+   <li><a href="lista_desordenada.html" class="no-ch">Lista Desordenada</a></li>
+   <li><a href="pregunta_de_eleccin_mltiple.html" class="no-ch">Pregunta de Elección Múltiple</a></li>
+   <li><a href="pregunta_de_seleccin_mltiple.html" class="no-ch">Pregunta de Selección Múltiple</a></li>
+   <li><a href="pregunta_verdadero__falso.html" class="no-ch">Pregunta Verdadero - Falso</a></li>
+   <li><a href="rellenar_huecos.html" class="no-ch">Rellenar Huecos</a></li>
+   <li><a href="video_interactivo.html" class="no-ch">Video Interactivo</a></li>
+</ul>
+</nav>
+<div id='topPagination'>
+<nav class="pagination noprt">
+<a href="actividad_desplegable.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="lista_desordenada.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+<div id="main-wrapper">
+<section id="main">
+<header id="nodeDecoration"><h1 id="nodeTitle">Cuestionario Scorm</h1></header>
+<article class="iDevice_wrapper textIdevice" id="id8">
+<div class="iDevice emphasis0" >
+<div id="ta8_135_2" class="block iDevice_content">
+<div class="exe-text"><p>El Cuestionario SCORM en eXeLearning es un iDevice diseñado específicamente para crear pruebas de evaluación que deben comunicarse con una plataforma de aprendizaje (LMS), como Moodle o Canvas.</p>
+<p>A diferencia de otras actividades de eXeLearning que solo sirven para que el alumno practique, el Cuestionario SCORM está hecho para que la nota se guarde automáticamente en el libro de calificaciones de tu curso</p></div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper QuizTestIdevice em_iDevice em_iDevice_question" id="id7">
+<script type="text/javascript">/*<![CDATA[*/
+var numQuestions = 3;
+var rawScore = 0;
+var actualScore = 0;
+var question0;
+var question1;
+var question2;
+var key0 = 1;
+var key1 = 1;
+var key2 = 2;
+function getAnswer()
+        {
+            for (var i=0; i < 4; i++)
+            {
+               if (document.getElementById("quizForm7").key0b7[i].checked)
+               {
+                  question0 = document.getElementById("quizForm7").key0b7[i].value;
+                  break;
+               }
+            }
+            
+            for (var i=0; i < 4; i++)
+            {
+               if (document.getElementById("quizForm7").key1b7[i].checked)
+               {
+                  question1 = document.getElementById("quizForm7").key1b7[i].value;
+                  break;
+               }
+            }
+            
+            for (var i=0; i < 4; i++)
+            {
+               if (document.getElementById("quizForm7").key2b7[i].checked)
+               {
+                  question2 = document.getElementById("quizForm7").key2b7[i].value;
+                  break;
+               }
+            }
+            }
+        function calcRawScore(){
+
+            if (question0 == key0)
+            {
+               rawScore++;
+            }
+            if (question1 == key1)
+            {
+               rawScore++;
+            }
+            if (question2 == key2)
+            {
+               rawScore++;
+            }
+        
+        }
+        
+        function calcScore2()
+        {
+            getAnswer();
+     
+            calcRawScore();
+            actualScore =  Math.round(rawScore / numQuestions * 100);
+            var id = "7";
+            document.getElementById("quizForm"+id).submitB.disabled = true;
+            var s = document.getElementById("quizFormScore"+id);
+                        var msg_str ="Su puntuación es %d%%";            msg_str = msg_str.replace("%d",actualScore).replace("%%","%");            if (s) { s.innerHTML = "<div class='feedback'><p>"+msg_str+"</p></div>"; } else { alert(msg_str); }
+           
+        }
+    /*]]>*/</script>
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><span class="iDeviceTitle">&nbsp;</span></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<form name="quizForm7" id="quizForm7" action="#" class="quiz-test-form">
+<input type="hidden" name="passrate" id="passrate-7" value="50" />
+<section class="question">
+<h1 class="js-sr-av">Pregunta</h1>
+<div id="taquestion0b7" class="block iDevice_content">
+<p>1. ¿Quién fue el responsable de organizar un intento de educación rudimentaria por correspondencia en Inglaterra en el año 1840?</p>
+</div>
+<section class="iDevice_answers">
+<h1 class="js-sr-av">Respuestas</h1>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="key0b71" class="sr-av"><a href="#answer-key0b71">Opción 1</a></label><input type="radio" name="key0b7" id="key0b71" value="0" />
+</p>
+<div class="iDevice_answer-content" id="answer-key0b71">
+<div id="taoptionAnswer0q0b7" class="block iDevice_content">
+<p>Lorenzo García Aretio.</p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="key0b72" class="sr-av"><a href="#answer-key0b72">Opción 2</a></label><input type="radio" name="key0b7" id="key0b72" value="1" />
+</p>
+<div class="iDevice_answer-content" id="answer-key0b72">
+<div id="taoptionAnswer1q0b7" class="block iDevice_content">
+<p>Isaac Pitman</p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="key0b73" class="sr-av"><a href="#answer-key0b73">Opción 3</a></label><input type="radio" name="key0b7" id="key0b73" value="2" />
+</p>
+<div class="iDevice_answer-content" id="answer-key0b73">
+<div id="taoptionAnswer2q0b7" class="block iDevice_content">
+<p>Nipper y Taylor</p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="key0b74" class="sr-av"><a href="#answer-key0b74">Opción 4</a></label><input type="radio" name="key0b7" id="key0b74" value="3" />
+</p>
+<div class="iDevice_answer-content" id="answer-key0b74">
+<div id="taoptionAnswer3q0b7" class="block iDevice_content">
+<p>Eduardo Rivera-Porto</p>
+</div>
+</div>
+</section>
+</section>
+</section>
+<section class="question">
+<h1 class="js-sr-av">Pregunta</h1>
+<div id="taquestion1b7" class="block iDevice_content">
+<p>2. Según la definición de García Aretio, la educación a distancia es un sistema tecnológico de comunicación bidireccional que sustituye la interacción personal en el aula por:</p>
+</div>
+<section class="iDevice_answers">
+<h1 class="js-sr-av">Respuestas</h1>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="key1b71" class="sr-av"><a href="#answer-key1b71">Opción 1</a></label><input type="radio" name="key1b7" id="key1b71" value="0" />
+</p>
+<div class="iDevice_answer-content" id="answer-key1b71">
+<div id="taoptionAnswer0q1b7" class="block iDevice_content">
+<p>a) El contacto físico semanal entre estudiantes y administrativos.</p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="key1b72" class="sr-av"><a href="#answer-key1b72">Opción 2</a></label><input type="radio" name="key1b7" id="key1b72" value="1" />
+</p>
+<div class="iDevice_answer-content" id="answer-key1b72">
+<div id="taoptionAnswer1q1b7" class="block iDevice_content">
+<p>b) La acción sistemática de diversos recursos didácticos y el apoyo de una organización tutorial.</p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="key1b73" class="sr-av"><a href="#answer-key1b73">Opción 3</a></label><input type="radio" name="key1b7" id="key1b73" value="2" />
+</p>
+<div class="iDevice_answer-content" id="answer-key1b73">
+<div id="taoptionAnswer2q1b7" class="block iDevice_content">
+<p>c) Un modelo de enseñanza basado únicamente en la radio y la televisión.</p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="key1b74" class="sr-av"><a href="#answer-key1b74">Opción 4</a></label><input type="radio" name="key1b7" id="key1b74" value="3" />
+</p>
+<div class="iDevice_answer-content" id="answer-key1b74">
+<div id="taoptionAnswer3q1b7" class="block iDevice_content">
+<p>d) La eliminación total de los procesos de evaluación y certificación</p>
+</div>
+</div>
+</section>
+</section>
+</section>
+<section class="question">
+<h1 class="js-sr-av">Pregunta</h1>
+<div id="taquestion2b7" class="block iDevice_content">
+<p>3. ¿Cuál es la característica de la EAD que sostiene que los sujetos de aprendizaje son capaces de autorregular y modificar sus comportamientos de manera voluntaria?</p>
+</div>
+<section class="iDevice_answers">
+<h1 class="js-sr-av">Respuestas</h1>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="key2b71" class="sr-av"><a href="#answer-key2b71">Opción 1</a></label><input type="radio" name="key2b7" id="key2b71" value="0" />
+</p>
+<div class="iDevice_answer-content" id="answer-key2b71">
+<div id="taoptionAnswer0q2b7" class="block iDevice_content">
+<p>a) El Modelo Integrador.</p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="key2b72" class="sr-av"><a href="#answer-key2b72">Opción 2</a></label><input type="radio" name="key2b7" id="key2b72" value="1" />
+</p>
+<div class="iDevice_answer-content" id="answer-key2b72">
+<div id="taoptionAnswer1q2b7" class="block iDevice_content">
+<p>b) El Aprendizaje Colaborativo.</p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="key2b73" class="sr-av"><a href="#answer-key2b73">Opción 3</a></label><input type="radio" name="key2b7" id="key2b73" value="2" />
+</p>
+<div class="iDevice_answer-content" id="answer-key2b73">
+<div id="taoptionAnswer2q2b7" class="block iDevice_content">
+<p>c) La Autonomía del Estudiante</p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="key2b74" class="sr-av"><a href="#answer-key2b74">Opción 4</a></label><input type="radio" name="key2b7" id="key2b74" value="3" />
+</p>
+<div class="iDevice_answer-content" id="answer-key2b74">
+<div id="taoptionAnswer3q2b7" class="block iDevice_content">
+<p>d) La Flexibilidad Curricular</p>
+</div>
+</div>
+</section>
+</section>
+</section>
+<div class="block iDevice_buttons">
+<p><input type="submit" name="submitB" value="ENVIAR RESPUESTAS" /> <span class="js-hidden js-warning">Habilitar JavaScript</span></p>
+</div>
+<div id="quizFormScore7"></div>
+</form>
+</div>
+</div>
+</div>
+</article>
+<div id="packageLicense" class="cc cc-by-sa">
+<p><span>Obra publicada con</span> <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Licencia Creative Commons Reconocimiento Compartir igual 4.0</a></p>
+</div>
+</section>
+</div>
+<div id='bottomPagination'>
+<nav class="pagination noprt">
+<a href="actividad_desplegable.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="lista_desordenada.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+</div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Creado con eXeLearning<span> (Ventana nueva)</span></span></a></p><script type="text/javascript" src="_style_js.js"></script></body></html>
